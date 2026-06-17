@@ -1,0 +1,5 @@
+claude-images/
+node_modules/
+*.log
+.DS_Store
+verify.mjs

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Comic — Doing Agile Wrong</title>
+<meta name="description" content="Read the full satirical comic: Petrocyne Global goes agile, panel by panel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23E8743B'/><text y='72' x='20' font-size='62' font-family='monospace' font-weight='bold'>A</text></svg>">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="logo">A</span>
+      <span>Doing Agile Wrong<small>Petrocyne Global · Transformation</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="comic.html" class="active">The Comic</a>
+      <a href="characters.html">The Cast</a>
+    </div>
+  </div>
+</nav>
+
+<!-- live running-gag dashboard -->
+<aside class="comic-hud" aria-hidden="true">
+  <h4><span class="blink"></span> Maturity Dashboard</h4>
+  <div class="act-name" id="hud-act">Act 1 — Pre-transformation baseline</div>
+  <div class="hud-row"><span class="k">Agile Maturity</span><span class="v up" id="hud-maturity">Level 0</span></div>
+  <div class="hud-row"><span class="k">Gas Throughput</span><span class="v down" id="hud-throughput">100%</span></div>
+  <div class="hud-row"><span class="k">Consultant Spend</span><span class="v down" id="hud-invoice">£0</span></div>
+</aside>
+
+<section class="comic-intro">
+  <div class="wrap">
+    <span class="maturity-badge"><span class="dot"></span> A PETROCYNE GLOBAL TRANSFORMATION</span>
+    <h1>Doing Agile Wrong</h1>
+    <p class="sub" style="color:var(--muted);max-width:640px;margin:0 auto">28 panels. Four acts. One book nobody opened. Scroll to begin — the dashboard on the right updates as the transformation “matures.”</p>
+  </div>
+</section>
+
+<main>
+  <div id="panels" class="panels wrap"></div>
+
+  <div class="wrap">
+    <div class="finale">
+      <span class="eyebrow" style="color:var(--mustard)">The End — for now</span>
+      <h2>Agile Maturity: Infinite. Gas produced: none.</h2>
+      <p>The board is visible from space. The book is still shrink-wrapped. And next year, apparently, they’re going <em>Lean</em>.</p>
+      <div class="cta">
+        <a class="btn primary" href="characters.html">Meet the people responsible →</a>
+        <a class="btn ghost" href="#top" onclick="window.scrollTo({top:0});return false;">Read it again</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p class="small" style="margin-top:0">Entirely fictional satire about clumsy corporate transformation — not about agile itself, and not about the real, genuinely-good book <em>Doing Agile Right</em> by Rigby, Elk &amp; Berez, here cast as the wisdom everyone ignores. © <span id="year"></span></p>
+  </div>
+</footer>
+
+<script src="js/comic-data.js"></script>
+<script src="js/comic.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

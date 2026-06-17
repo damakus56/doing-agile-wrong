@@ -1,0 +1,504 @@
+{
+  "meta": {
+    "title": "Doing Agile Wrong",
+    "subtitle": "How Petrocyne Global Went Agile by Doing the Exact Opposite of the Book",
+    "premise": "A fictional multinational oil & gas company, Petrocyne Global, decides to 'go agile' across its gas processing plant and wider org. Leadership hands every employee the real book 'Doing Agile Right' (Rigby, Elk & Berez) and then proceeds to violate every principle in it. The book is the wise, ignored voice; the company is the joke. Satire targets the clueless company, never the book or its real authors.",
+    "tone": "Sharp, dry, sarcastic corporate satire. Dilbert meets a real transformation gone wrong. Smart, recognizable absurdity, never slapstick. Diversity is realism, never the joke.",
+    "bookHandling": "Reference the book's genuine principles only (agile isn't for every function; don't cargo-cult ceremonies; leadership behavior must change too; small empowered teams; stop micromanaging). Never quote its text. The book physically recurs, always unread."
+  },
+  "artStyle": {
+    "locked": "Flat vector editorial-cartoon illustration. Clean bold uniform outlines, geometric simplified shapes, expressive but minimal facial features. Limited corporate palette: deep slate-navy, teal, warm safety-orange accent, mustard, off-white paper background with subtle paper-grain texture. Flat cell shading with simple soft drop shadows. New-Yorker-cartoon-meets-corporate-explainer look. Absolutely NOT photorealistic, NOT 3D render, NOT painterly. Consistent line weight across all panels. Wide 4:3 panel framing.",
+    "palette": {
+      "paper": "#F4EFE6",
+      "navy": "#1F2A44",
+      "teal": "#2A9D8F",
+      "orange": "#E8743B",
+      "mustard": "#E9C46A",
+      "ink": "#222018"
+    },
+    "negativePrompt": "no photorealism, no 3D, no CGI render, no painterly brushwork, no gradients-heavy lighting, no real company logos, no real brand names, no text-heavy speech bubbles baked in, no extra fingers"
+  },
+  "characters": [
+    {
+      "id": "reg",
+      "name": "Sir Reginald 'Reg' Ashworth",
+      "role": "CEO of Petrocyne Global. The clueless, indifferent company head.",
+      "demographics": "White British man, late 60s.",
+      "personality": "Serenely oblivious old-money executive. Checked out, golf-obsessed, rubber-stamps anything that sounds modern. Treats agile as the best thing since sliced bread because a consultant told him so. Never sees the plant floor.",
+      "visualDescriptor": "an elderly white British man in his late 60s with a bald shiny head and neat silver hair at the sides, bushy silver eyebrows, ruddy cheeks, wearing a sharp navy pinstripe three-piece suit with a small gold lapel pin and a maroon tie, a single white golf glove always on his right hand, a permanent serene oblivious half-smile",
+      "signatureProps": "white golf glove, gold lapel pin, occasionally a golf putter"
+    },
+    {
+      "id": "priya",
+      "name": "Priya Venkataraman",
+      "role": "VP & Head of Business Improvement & Transformation (the 'BIT' team). Chief evangelist.",
+      "demographics": "Indian woman, early 40s.",
+      "personality": "Relentless agile evangelist who understands none of it and genuinely believes she is a visionary. Speaks only in buzzwords. Markets the disaster as revolutionary. Steve-Jobs cosplay energy. Sincere, never cynical — that's what makes her dangerous.",
+      "visualDescriptor": "an Indian woman in her early 40s with shoulder-length straight black hair tucked behind one ear, warm brown skin, bold red rectangular statement glasses, wearing a black turtleneck and slim charcoal trousers, a lanyard, always holding a small silver presentation slide-clicker like a magic wand, single white earbud in one ear, bright confident open-mouthed presenting expression",
+      "signatureProps": "silver slide-clicker held like a wand, red statement glasses, single white earbud"
+    },
+    {
+      "id": "dieter",
+      "name": "Dieter Brandt",
+      "role": "Lead Agile Transformation Consultant from 'Apex Quadrant Partners'. The expensive consultant.",
+      "demographics": "White German man, early 50s.",
+      "personality": "Smooth, billows jargon, makes everything worse and bills enormously. His invoice doubles every time he appears. Recommends transformations to fix transformations. Quietly buying a yacht.",
+      "visualDescriptor": "a tall white German man in his early 50s with slicked-back salt-and-pepper hair, sharp angular clean-shaven face, rimless rectangular designer glasses, wearing an expensive tailored light-grey suit with no tie and an open collar, holding a slim black leather portfolio and a long curling paper invoice, a faint knowing smirk",
+      "signatureProps": "slim black leather portfolio embossed 'AQP', a curling paper invoice, rimless glasses"
+    },
+    {
+      "id": "fatima",
+      "name": "Fatima Al-Rashid",
+      "role": "Lead Process Engineer at the gas processing plant. Frontline voice of reason.",
+      "demographics": "Emirati / Gulf-Arab woman, mid 30s.",
+      "personality": "Brilliant, competent, exhausted. Knows the whole thing is a disaster and that efficiency is tanking, but only mutters it among frontline peers. The closest the comic gets to a truth-teller — yet even she stays quiet upward. The emperor-has-no-clothes tension lives in her face.",
+      "visualDescriptor": "an Emirati Gulf-Arab woman in her mid 30s wearing a teal hijab neatly tucked under a white hard hat covered in small engineering stickers, warm light-brown skin, safety glasses pushed up onto the hard hat, orange high-visibility coveralls over a long-sleeve top, holding a clipboard and a large steel coffee thermos, a tired knowing deadpan expression with one raised eyebrow",
+      "signatureProps": "sticker-covered white hard hat, teal hijab, oversized steel coffee thermos, clipboard"
+    },
+    {
+      "id": "joe",
+      "name": "Joe Brennan",
+      "role": "Veteran plant operator/technician, near retirement.",
+      "demographics": "White Irish-American man, early 60s.",
+      "personality": "Gruff, deadpan, has seen every management fad come and go. Counts down the days to retirement. Delivers dry one-liners. Uses his copy of the book as furniture.",
+      "visualDescriptor": "a stocky white Irish-American man in his early 60s with a short grey beard, weathered ruddy face, reading glasses hanging on a cord around his neck, a grey flat cap, wearing a yellow high-visibility vest over a green flannel shirt, holding a battered metal lunchbox, a permanently unimpressed deadpan frown",
+      "signatureProps": "grey flat cap, reading glasses on a cord, battered metal lunchbox, green flannel"
+    },
+    {
+      "id": "kwame",
+      "name": "Kwame Osei",
+      "role": "Young control-room engineer, recent graduate. Audience surrogate.",
+      "demographics": "Ghanaian man, mid 20s.",
+      "personality": "Arrives bright-eyed and hopeful, slowly becomes horrified as he tracks the absurd metrics. The reader sees the collapse through his disillusionment.",
+      "visualDescriptor": "a young Ghanaian man in his mid 20s with short cropped black hair and dark brown skin, a neat short beard, wearing a yellow high-visibility vest over a teal hoodie, large over-ear headphones resting around his neck, holding a tablet, an earnest expressive face that shifts from hopeful to alarmed",
+      "signatureProps": "over-ear headphones around neck, tablet, teal hoodie under hi-vis vest"
+    },
+    {
+      "id": "linda",
+      "name": "Linda Kowalski",
+      "role": "Plant Operations Manager. The careerist middle manager.",
+      "demographics": "Polish-American woman, early 50s.",
+      "personality": "Terrified of leadership, obsessed with promotion. Nods at everything, throttles all bad news before it travels upward. Speaks fluent meeting-filler: 'let's circle back', 'park it', 'take it offline'. The valve that stops truth reaching the top.",
+      "visualDescriptor": "a Polish-American woman in her early 50s with a sleek blonde bob, pale skin, wearing a structured plum blazer over a white blouse, a lanyard with a large badge reading 'AGILE CHAMPION', clutching a smartphone in one hand, a tense forced over-bright smile",
+      "signatureProps": "plum blazer, 'AGILE CHAMPION' lanyard badge, smartphone always in hand, blonde bob"
+    },
+    {
+      "id": "tyler",
+      "name": "Tyler Nguyen-O'Brien",
+      "role": "Freshly 'Certified Scrum Master'. Runs the ceremonies.",
+      "demographics": "Mixed Vietnamese-Irish man, late 20s.",
+      "personality": "Wildly over-enthusiastic, certified last week, runs 90-minute '15-minute stand-ups'. Treats sticky notes and story points as sacred. Means well, makes everything slower.",
+      "visualDescriptor": "a mixed Vietnamese-Irish man in his late 20s with messy reddish-brown hair and light-tan skin, freckles, wearing a tucked-in branded teal company polo shirt, a lanyard crowded with a dozen colourful certification badges, holding up a big foam cube labelled with a number, a sticky-note pad clipped at his belt, a manic over-eager grin",
+      "signatureProps": "crowded certification-badge lanyard, foam story-point cube, belt-holstered sticky-note pad, teal polo"
+    },
+    {
+      "id": "bea",
+      "name": "Beatriz 'Bea' Santos",
+      "role": "Plant office administrator. The secret hero keeping things running.",
+      "demographics": "Brazilian woman, late 30s.",
+      "personality": "Maintains the ever-growing Kanban board for show, while secretly running the entire plant on a hidden paper notebook labelled 'ACTUAL WORK'. Quietly competent, dryly amused, the real reason the plant hasn't exploded.",
+      "visualDescriptor": "a Brazilian woman in her late 30s with curly dark-brown hair in a loose bun, warm tan skin, round tortoiseshell glasses, wearing a mustard cardigan over a simple top, a huge ring of keys clipped to her belt, hugging a thick worn spiral notebook with 'ACTUAL WORK' hand-written on the cover, a calm wry half-smile",
+      "signatureProps": "mustard cardigan, round tortoiseshell glasses, huge ring of keys, 'ACTUAL WORK' notebook"
+    }
+  ],
+  "runningGags": [
+    {
+      "id": "kanban",
+      "name": "The Kanban Board That Ate the Plant",
+      "setup": "Starts as one modest sticky-note board. Grows every act. The 'Blocked' column metastasizes fastest.",
+      "escalation": "Covers a wall, then the control-room windows, then the fire exit, then a cooling tower, then is visible from space on the final satellite shot.",
+      "payoff": "Final wide shot: the Kanban board is geological, swallowing the cooling tower, visible from orbit; the 'Blocked' column is its own weather system."
+    },
+    {
+      "id": "maturity",
+      "name": "The Agile Maturity Score",
+      "setup": "A glossy dashboard score that only ever goes UP, in perfect inverse correlation with the plant's actual gas throughput, which only ever goes DOWN.",
+      "escalation": "Level 3 (throughput -18%), Level 7 (throughput -50%, champagne), Level 11 'HYPER-AGILE / beyond the framework' (throughput near zero).",
+      "payoff": "Final dashboard reads 'Level INFINITY' while the throughput gauge reads a flat dead zero."
+    },
+    {
+      "id": "invoice",
+      "name": "The Consultant Invoice",
+      "setup": "Dieter's Apex Quadrant invoice doubles every appearance, and keeps doubling between appearances too.",
+      "escalation": "On-panel: GBP 250,000 (p06), 500,000 (p14), 1,000,000 (p21). The doublings continue off-panel (2M, 4M, 8M, 16M, 32M) printed down an unspooling roll.",
+      "payoff": "Final invoice (p25) shows the full doubling ladder 1M->2M->4M->8M->16M->32M->64M printed down a roll that spills off-panel, totalling 'GBP 64,000,000 (+ synergies)'; Dieter has bought a yacht named 'Velocity'."
+    },
+    {
+      "id": "book",
+      "name": "The Unread Book",
+      "setup": "Every employee is handed a shrink-wrapped copy of 'Doing Agile Right'. Nobody opens it.",
+      "escalation": "Used as a table shim, a coffee coaster, a doorstop, propping up the wobbling Kanban board.",
+      "payoff": "In the final panel the book is still shrink-wrapped, still propping the giant board; in the epilogue a fresh shrink-wrapped copy is re-ordered as the company pivots to the next fad."
+    },
+    {
+      "id": "countdown",
+      "name": "Joe's Retirement Countdown",
+      "setup": "Joe announces the days until retirement.",
+      "escalation": "A recurring tag that barely moves: 412 (p07) -> 410 (p15) -> 408 (p24), establishing it only ever creeps down a day or two.",
+      "payoff": "By the epilogue (p28) the number has gone UP to 417, not down — a 'sprint' pushed his retirement back, inverting the slow baseline."
+    }
+  ],
+  "acts": [
+    {
+      "act": 1,
+      "title": "The Gospel of Agile",
+      "panels": [
+        {
+          "id": "p01",
+          "characters": ["reg"],
+          "setting": "Petrocyne Global glass HQ boardroom, floor-to-ceiling windows, a gas plant skyline with flare stacks visible far below.",
+          "visual": "Reg leans back at a vast empty boardroom table, feet up, idly studying a wall chart whose line slopes gently downward. A consultant's silhouette gestures at it.",
+          "dialogue": [{"speaker": "reg", "line": "Profits down again. Hmm. Is there something... modern we could buy?"}],
+          "caption": "Petrocyne Global. 60,000 employees. 14 countries. One very expensive idea.",
+          "jokeBeat": "The whole catastrophe begins with boredom at the top, not malice."
+        },
+        {
+          "id": "p02",
+          "characters": ["priya", "reg"],
+          "setting": "Same boardroom.",
+          "visual": "Priya stands triumphantly, slide-clicker raised like a wand, gesturing at a slide that simply reads 'AGILE'. Reg beams serenely.",
+          "dialogue": [
+            {"speaker": "priya", "line": "Sir Reginald — we don't fix the numbers. We TRANSFORM. We go Agile. Plant-wide. Org-wide. Soul-wide."},
+            {"speaker": "reg", "line": "Marvelous. Is it... agile?"}
+          ],
+          "caption": "",
+          "jokeBeat": "Priya sells a mindset; Reg buys a word."
+        },
+        {
+          "id": "p03",
+          "characters": ["joe", "kwame", "fatima"],
+          "setting": "Plant break room, lockers, a wobbly table, a flare stack out the window.",
+          "visual": "A pallet of shrink-wrapped books labelled 'Doing Agile Right' is being handed out. Joe immediately wedges his copy under the short leg of the wobbly table. Kwame reads the cover with genuine interest. Fatima sips from her giant thermos.",
+          "dialogue": [
+            {"speaker": "kwame", "line": "Free book! 'Doing Agile Right.' Maybe this'll actually be good?"},
+            {"speaker": "joe", "line": "It's good for one thing, kid. Now the table doesn't wobble."}
+          ],
+          "caption": "Every employee received a copy. The shrink-wrap was never removed.",
+          "jokeBeat": "The book gag is established: wise advice, instantly furniture."
+        },
+        {
+          "id": "p04",
+          "characters": ["priya", "tyler", "linda"],
+          "setting": "Packed town-hall auditorium, giant screen reading 'AGILE: IT'S A MINDSET, NOT A PROCESS'.",
+          "visual": "Priya on stage mid-evangelism. The audience holds 'BUZZWORD BINGO' cards; one worker has nearly a full row. Tyler claps too hard. Linda nods in the front row, AGILE CHAMPION badge gleaming.",
+          "dialogue": [
+            {"speaker": "priya", "line": "Agile isn't a methodology. It's a JOURNEY. It's a HEARTBEAT. It's a... pivoting synergy of empowered velocity!"},
+            {"speaker": "linda", "line": "(whispering) Absolutely. Love that. So true."}
+          ],
+          "caption": "Attendance was mandatory. Comprehension was optional.",
+          "jokeBeat": "Buzzword bingo as a running visual; the marketing machine in full swing."
+        },
+        {
+          "id": "p05",
+          "characters": ["fatima"],
+          "setting": "Quiet corner of the auditorium afterward; the discarded book sits on a chair.",
+          "visual": "Fatima glances at the actual book, a single page glowing as if it held wisdom. A clean quote-card graphic floats beside her, attributed to 'the book nobody opened'.",
+          "dialogue": [
+            {"speaker": "fatima", "line": "The actual book literally says: agile isn't for every function, and don't cargo-cult the ceremonies."},
+            {"speaker": "fatima", "line": "We are about to cargo-cult every ceremony. On a gas plant."}
+          ],
+          "caption": "THE BOOK'S REAL ADVICE, #1: Agile isn't right for everything. Don't copy the rituals without the thinking.",
+          "jokeBeat": "Establishes the satirical device — book = wisdom, ignored. The company does the opposite."
+        },
+        {
+          "id": "p06",
+          "characters": ["dieter", "priya"],
+          "setting": "HQ lobby, a sleek banner reading 'APEX QUADRANT PARTNERS'.",
+          "visual": "Dieter shakes Priya's hand while sliding a long invoice across with the other. The invoice reads 'PHASE ZERO: DISCOVERY OF THE DISCOVERY — GBP 250,000'.",
+          "dialogue": [
+            {"speaker": "dieter", "line": "Before transformation, we must transform our understanding of the transformation. This is Phase Zero."},
+            {"speaker": "priya", "line": "Visionary."}
+          ],
+          "caption": "INVOICE #1: GBP 250,000",
+          "jokeBeat": "Consultant and invoice gag established at GBP 250k."
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "title": "The Ceremonies Descend",
+      "panels": [
+        {
+          "id": "p07",
+          "characters": ["tyler", "fatima", "joe", "kwame"],
+          "setting": "Outdoors at the plant at 7am, cold, breath visible, beside a towering flare stack.",
+          "visual": "Tyler runs a stand-up holding his foam story-point cube. A big clock on the gantry reads 90 MINUTES. The shivering crew stand in a ragged circle, breath fogging. Joe stares into the middle distance.",
+          "dialogue": [
+            {"speaker": "tyler", "line": "Great quick fifteen-minute stand-up, team! Now — everyone share your blockers, your feelings about your blockers, and a fun fact!"},
+            {"speaker": "joe", "line": "Fun fact: it's been ninety minutes. 412 days till I retire."}
+          ],
+          "caption": "The Daily Stand-Up. Held standing. Outdoors. In February.",
+          "jokeBeat": "Ceremony theater; Joe's countdown introduced at 412."
+        },
+        {
+          "id": "p08",
+          "characters": ["tyler", "fatima"],
+          "setting": "Control room, a small new sticky-note Kanban board on one wall.",
+          "visual": "Tyler holds up the foam cube reading '13'. Fatima points a wrench at a corroded valve diagram. The Kanban board is modest — three columns, a few notes.",
+          "dialogue": [
+            {"speaker": "tyler", "line": "Okay, 'Replace Corroded Valve' — I'm feeling thirteen story points. Anyone feel eight? Let's planning-poker it."},
+            {"speaker": "fatima", "line": "Or... I could just go replace the valve. It's right there."}
+          ],
+          "caption": "",
+          "jokeBeat": "Story points vs. real work. Kanban board first appears, small."
+        },
+        {
+          "id": "p09",
+          "characters": ["bea", "tyler"],
+          "setting": "Control room, days later.",
+          "visual": "The Kanban board has visibly grown — now five columns spilling onto the next wall, the 'BLOCKED' column already overstuffed with orange notes. Bea, ignored in the corner, quietly writes in her 'ACTUAL WORK' notebook. Tyler proudly adds yet another sticky.",
+          "dialogue": [
+            {"speaker": "tyler", "line": "Look at our WIP! The board's never been so alive!"},
+            {"speaker": "bea", "line": "(not looking up) Mm. The plant runs on this notebook. The wall is for you."}
+          ],
+          "caption": "",
+          "jokeBeat": "Kanban escalates; Bea's secret system established."
+        },
+        {
+          "id": "p10",
+          "characters": ["priya", "kwame", "linda"],
+          "setting": "QBR (Quarterly Business Review) meeting room, projector glowing with a soaring 'VELOCITY' chart.",
+          "visual": "Priya presents a chart rocketing UP labelled 'VELOCITY'. Kwame, in the back, holds his tablet showing a separate chart labelled 'GAS ACTUALLY PRODUCED' sloping DOWN. His face is beginning to fall.",
+          "dialogue": [
+            {"speaker": "priya", "line": "Velocity is up forty percent! We are SHIPPING!"},
+            {"speaker": "kwame", "line": "(to himself) Shipping... what, exactly? The gas output's down."}
+          ],
+          "caption": "QBR: Quarterly Buzzword Recital.",
+          "jokeBeat": "Velocity-up / output-down divergence; Kwame's disillusionment begins."
+        },
+        {
+          "id": "p11",
+          "characters": ["priya", "reg"],
+          "setting": "Leadership office with a giant glossy wall dashboard.",
+          "visual": "A slick dashboard: 'AGILE MATURITY: LEVEL 3' glowing green, beside a small red gauge 'THROUGHPUT -18%' that everyone ignores. Priya gestures proudly at the green number; Reg claps with his golf glove.",
+          "dialogue": [
+            {"speaker": "priya", "line": "We've reached Agile Maturity Level Three, Sir Reginald."},
+            {"speaker": "reg", "line": "Three! Splendid. What's the little red one?"},
+            {"speaker": "priya", "line": "Legacy noise. We'll mute it."}
+          ],
+          "caption": "MATURITY: LEVEL 3   |   THROUGHPUT: -18%",
+          "jokeBeat": "The inverse-correlation maturity gag is locked in: score up, plant down."
+        },
+        {
+          "id": "p12",
+          "characters": ["reg", "linda"],
+          "setting": "Plant floor, Reg's rare visit, an enormous memo pinned to a noticeboard.",
+          "visual": "A giant memo headed 'RADICAL EMPOWERMENT' whose bullet points dictate, in tiny print, exactly how, when and in what font every worker must be 'empowered'. Reg points at it approvingly; Linda nods so hard she's a blur.",
+          "dialogue": [
+            {"speaker": "reg", "line": "I've empowered everyone. Personally. With this fourteen-page mandatory memo on how to be empowered."},
+            {"speaker": "linda", "line": "Such bold trust, Sir Reginald."}
+          ],
+          "caption": "THE BOOK'S REAL ADVICE, #2: Leaders must change their OWN behaviour — and stop micromanaging.",
+          "jokeBeat": "Leadership behaviour unchanged; micromanagement rebranded as empowerment. Book principle violated."
+        },
+        {
+          "id": "p13",
+          "characters": ["fatima", "linda"],
+          "setting": "Linda's office doorway.",
+          "visual": "Fatima, earnest, holds up her clipboard showing a falling efficiency line. Linda, half-turned away, is already physically miming dropping the concern into an invisible parking lot, smile fixed.",
+          "dialogue": [
+            {"speaker": "fatima", "line": "Linda — efficiency is genuinely tanking. The ceremonies are eating the actual work. Leadership needs to hear this."},
+            {"speaker": "linda", "line": "Love this energy. Let's PARK it, circle back, and take it offline. Great stuff."}
+          ],
+          "caption": "",
+          "jokeBeat": "Middle-manager truth-throttling; bad news never travels upward."
+        },
+        {
+          "id": "p14",
+          "characters": ["dieter", "priya"],
+          "setting": "HQ corridor.",
+          "visual": "Dieter presents a thicker invoice: 'GBP 500,000'. Behind him a new banner reads 'SAFe-ER THAN SAFe: SCALED HYPER-AGILE'. Priya is rapt.",
+          "dialogue": [
+            {"speaker": "dieter", "line": "Your transformation is under-transformed. You need our scaled framework. And a framework for the framework."},
+            {"speaker": "priya", "line": "Take my budget. Take all of it."}
+          ],
+          "caption": "INVOICE #2: GBP 500,000",
+          "jokeBeat": "Double-down begins; invoice doubles to 500k."
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "title": "The Emperor's New Backlog",
+      "panels": [
+        {
+          "id": "p15",
+          "characters": ["joe", "tyler", "fatima"],
+          "setting": "Plant floor beside a large silent compressor with a red fault light.",
+          "visual": "Joe points at a dead compressor, red light blinking. Tyler, unbothered, holds a sticky note toward the giant Kanban board. Fatima pinches the bridge of her nose.",
+          "dialogue": [
+            {"speaker": "joe", "line": "The number-two compressor is down. As in, off. As in, the plant."},
+            {"speaker": "tyler", "line": "Perfect — I'll add it to the backlog. We'll groom it Thursday. Maybe refine it next sprint."},
+            {"speaker": "joe", "line": "410 days."}
+          ],
+          "caption": "",
+          "jokeBeat": "Real failure deferred into ceremony; countdown ticks to 410."
+        },
+        {
+          "id": "p16",
+          "characters": ["kwame", "bea"],
+          "setting": "Control room, now overrun.",
+          "visual": "The Kanban board has metastasized across every wall, over the windows, and someone has stuck notes across the FIRE EXIT sign. Kwame stares, aghast. Bea calmly steps through a small gap she keeps clear, hugging her notebook.",
+          "dialogue": [
+            {"speaker": "kwame", "line": "There are sticky notes on the fire exit."},
+            {"speaker": "bea", "line": "Column's called 'Blocked'. Accurate, for once."}
+          ],
+          "caption": "",
+          "jokeBeat": "Kanban swallows the room; the 'Blocked' pun lands."
+        },
+        {
+          "id": "p17",
+          "characters": ["priya", "linda", "tyler"],
+          "setting": "Office party with balloons, beside the glowing dashboard.",
+          "visual": "Champagne and a banner: 'MATURITY LEVEL 7 — WE DID IT!'. The throughput gauge in the corner reads '-50%' and an alarm panel blinks orange, entirely ignored. Tyler pops a cork.",
+          "dialogue": [
+            {"speaker": "priya", "line": "Level SEVEN, people! Halfway to Hyper-Agile!"},
+            {"speaker": "linda", "line": "(eyeing the blinking alarm) Should we— no. No. Champagne."}
+          ],
+          "caption": "MATURITY: LEVEL 7   |   THROUGHPUT: -50%",
+          "jokeBeat": "Celebrating maturity while the plant fails; inverse gag escalates."
+        },
+        {
+          "id": "p18",
+          "characters": ["priya", "kwame", "joe"],
+          "setting": "Town hall 2.0, a new poster dominating the stage.",
+          "visual": "Behind Priya a giant poster has mutated from 'FAIL FAST' to 'FAIL FASTER' with a third line freshly taped on: 'FAIL CONTINUOUSLY AT SCALE'. The crowd is stone-faced. Kwame and Joe exchange a look.",
+          "dialogue": [
+            {"speaker": "priya", "line": "Our new stretch target: Agile Maturity Level Ten. We will fail faster than ever before!"},
+            {"speaker": "joe", "line": "(muttering) Finally, a target we'll hit."}
+          ],
+          "caption": "",
+          "jokeBeat": "Slogan escalation gag; the only honest line is the failure one."
+        },
+        {
+          "id": "p19",
+          "characters": ["fatima", "joe", "kwame", "bea"],
+          "setting": "Break room, door shut, low light — the whisper network.",
+          "visual": "The four frontline characters huddle conspiratorially around the wobbly table (still shimmed by the book). Kwame has slid the shrink-wrapped book half out from under the table leg, about to finally read it; Joe pins it back in place with one finger. Bea opens her 'ACTUAL WORK' notebook on the table like contraband. Everyone leans in.",
+          "dialogue": [
+            {"speaker": "kwame", "line": "We all see it, right? It's not working. At all. Maybe the answer's literally in this book — has anyone even—"},
+            {"speaker": "joe", "line": "Leave it, kid. That book's the only load-bearing thing in this room."},
+            {"speaker": "fatima", "line": "And telling who? Every layer above us is performing delight for the layer above THEM."},
+            {"speaker": "bea", "line": "Meanwhile this notebook is the only thing keeping the plant alive. Don't tell anyone."}
+          ],
+          "caption": "Everyone on the floor knew. Nobody upstairs could be told.",
+          "jokeBeat": "Emperor-has-no-clothes stated plainly; the unread book gets an ACTIVE beat (Kwame nearly reads it, Joe stops him) that foreshadows the 'load-bearing' payoff in p27; the secret notebook revealed as the real system."
+        },
+        {
+          "id": "p20",
+          "characters": ["linda", "priya", "reg"],
+          "setting": "A QBR — characters drawn as a vertical chain, each facing the next one up.",
+          "visual": "A literal chain of nodding: Linda smiles up at Priya, Priya smiles up at Reg, Reg smiles serenely at nothing. Each thinks the one above believes it. Speech tails show each privately sweating.",
+          "dialogue": [
+            {"speaker": "linda", "line": "(out loud) Tremendous progress! (thinking) It's on fire."},
+            {"speaker": "priya", "line": "(out loud) Tremendous progress! (thinking) Is it on fire?"},
+            {"speaker": "reg", "line": "(out loud) Tremendous progress! (thinking) What's a compressor?"}
+          ],
+          "caption": "",
+          "jokeBeat": "The nodding chain — everyone performs belief for the next person up."
+        },
+        {
+          "id": "p21",
+          "characters": ["dieter", "priya"],
+          "setting": "HQ office.",
+          "visual": "Dieter slides over an invoice reading 'GBP 1,000,000'. His proposal slide reads 'A TRANSFORMATION TO FIX THE TRANSFORMATION'. Priya signs without reading.",
+          "dialogue": [
+            {"speaker": "dieter", "line": "The transformation is failing. The solution, naturally, is a second transformation. To transform the first one."},
+            {"speaker": "priya", "line": "Where do I sign?"}
+          ],
+          "caption": "INVOICE #3: GBP 1,000,000",
+          "jokeBeat": "Meta double-down; invoice hits a million."
+        }
+      ]
+    },
+    {
+      "act": 4,
+      "title": "Doubling Down",
+      "panels": [
+        {
+          "id": "p22",
+          "characters": ["kwame", "fatima", "bea"],
+          "setting": "Control room, dim, most screens dark.",
+          "visual": "The big dashboard blazes 'AGILE MATURITY: LEVEL 11 — HYPER-AGILE (BEYOND THE FRAMEWORK)' — overshooting last week's Level Ten target. Beside it the throughput gauge needle lies flat on the peg at zero. Kwame and Fatima are lit only by the dashboard glow. Bea quietly closes her 'ACTUAL WORK' notebook for the first time, its pages now blank.",
+          "dialogue": [
+            {"speaker": "kwame", "line": "Output is basically zero."},
+            {"speaker": "fatima", "line": "And we've never been more mature. Level eleven. We blew past the target. Beyond the framework, Kwame."},
+            {"speaker": "bea", "line": "Even my notebook's out of work. You can't write down gas that nobody's making."}
+          ],
+          "caption": "MATURITY: LEVEL 11   |   THROUGHPUT: 0%",
+          "jokeBeat": "Peak inverse correlation: maximum maturity, dead plant. Bea's load-bearing notebook finally has nothing to hold up — her thread ties to the throughput collapse."
+        },
+        {
+          "id": "p23",
+          "characters": ["reg"],
+          "setting": "Glossy press-interview set, a window behind showing the frozen plant.",
+          "visual": "Reg beams into a camera under a chyron reading 'WORLD'S MOST AGILE ENERGY COMPANY?'. Through the window behind him, the Kanban board is visibly swallowing a cooling tower and the flare is barely a flicker.",
+          "dialogue": [
+            {"speaker": "reg", "line": "Petrocyne Global is, without question, the most agile energy company on Earth. The numbers? Oh, the numbers are very... agile."}
+          ],
+          "caption": "",
+          "jokeBeat": "Leadership obliviousness peaks; visual collapse framed behind the boast."
+        },
+        {
+          "id": "p24",
+          "characters": ["priya", "tyler", "linda", "joe"],
+          "setting": "Stage, a fresh banner 'AGILE 2.0'.",
+          "visual": "Priya unveils a banner reading 'AGILE 2.0: WE GO AGILE ON THE TRANSFORMATION'. Tyler releases a flock of new sticky notes into the air like confetti. Linda applauds with terrified eyes. In the back row, Joe checks a small worn calendar with utter resignation.",
+          "dialogue": [
+            {"speaker": "priya", "line": "It's not failing — it's not agile ENOUGH. So we double down. More ceremonies. More consultants. Higher maturity targets!"},
+            {"speaker": "tyler", "line": "MORE STICKY NOTES!"},
+            {"speaker": "joe", "line": "(muttering) 408 days. Somehow it never gets closer."}
+          ],
+          "caption": "The response to collapse was, of course, more of it.",
+          "jokeBeat": "The doubling-down climax stated outright."
+        },
+        {
+          "id": "p25",
+          "characters": ["dieter"],
+          "setting": "A marina; a gleaming yacht in the background.",
+          "visual": "Dieter, sunglasses on, unfurls an invoice so long it spills off the bottom of the panel; printed down the roll is the doubling ladder '1M, 2M, 4M, 8M, 16M, 32M' ending in a bold total 'GBP 64,000,000 (+ SYNERGIES)'. Behind him a yacht's hull is lettered 'VELOCITY'. He gives a tiny salute.",
+          "dialogue": [
+            {"speaker": "dieter", "line": "It simply kept doubling. I didn't even need to be in the room. Transformation is a journey — mostly mine, to the marina."}
+          ],
+          "caption": "INVOICE #4: GBP 64,000,000 (+ synergies) — it doubled, and doubled, and doubled.",
+          "jokeBeat": "Invoice payoff: the doubling ladder is printed on the roll so the 64M reads as honest continuous doubling; yacht named Velocity."
+        },
+        {
+          "id": "p26",
+          "characters": ["kwame", "linda", "priya"],
+          "setting": "All-hands meeting, a microphone stand in the aisle.",
+          "visual": "Kwame stands at the mic, brave, the whole room frozen. A single beat of silence. Linda is already gliding toward him with a serene smile and an outstretched 'let's-take-this-offline' hand.",
+          "dialogue": [
+            {"speaker": "kwame", "line": "Can I just— what if it's... not working? What if none of it ever worked?"},
+            {"speaker": "linda", "line": "GREAT feedback. Let's take that offline. Thanks so much. Next slide!"}
+          ],
+          "caption": "For one second, someone almost said it.",
+          "jokeBeat": "The near-truth, instantly buried. Emperor stays clothed."
+        },
+        {
+          "id": "p27",
+          "characters": ["bea", "joe"],
+          "setting": "Wide establishing shot from above / near-orbital satellite view of the whole plant.",
+          "visual": "A sweeping wide shot: the Kanban board is now geological, sprawling across the site and swallowing a cooling tower, visible from orbit, its 'BLOCKED' column its own storm system. The dashboard, on a billboard, reads 'MATURITY: LEVEL INFINITY'. Down in a tiny corner, the unread shrink-wrapped book still props up the colossal board. The flare is a dying flicker.",
+          "dialogue": [
+            {"speaker": "bea", "line": "(tiny, from below) Still holding up the whole thing. And nobody opened it."}
+          ],
+          "caption": "Petrocyne Global. Agile Maturity: Infinite. Gas produced: none. The book that warned them: load-bearing, unread.",
+          "jokeBeat": "All three primary gags pay off in one shot: Kanban from orbit, Level Infinity, the unread book literally load-bearing."
+        },
+        {
+          "id": "p28",
+          "characters": ["joe", "kwame"],
+          "setting": "Break room, months later — epilogue.",
+          "visual": "A fresh pallet of shrink-wrapped books arrives — but the cover now reads 'DOING LEAN RIGHT'. A new memo on the wall: 'NEXT YEAR: WE'RE GOING LEAN'. Joe wedges the new book under the still-wobbly table. Kwame slumps.",
+          "dialogue": [
+            {"speaker": "kwame", "line": "They reordered the books. New transformation. 'Lean,' now."},
+            {"speaker": "joe", "line": "417 days. They added a sprint."}
+          ],
+          "caption": "The cycle resets. The shrink-wrap stays on. The countdown goes the wrong way.",
+          "jokeBeat": "Epilogue payoff: the cycle repeats, book re-ordered and unread, and Joe's countdown went UP."
+        }
+      ]
+    }
+  ]
+}
