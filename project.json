@@ -1,0 +1,12 @@
+{
+  "name": "doing-agile-wrong",
+  "domain": "04-websites",
+  "status": "done",
+  "description": "Satirical web-comic about a corporate agile transformation doing the exact opposite of the book (public).",
+  "stack": "static site",
+  "links": {
+    "github": "https://github.com/damakus56/doing-agile-wrong",
+    "manual": "README.md"
+  },
+  "reviewed": "2026-07-11"
+}
